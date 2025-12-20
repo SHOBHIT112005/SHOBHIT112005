@@ -1,136 +1,137 @@
-## 👋 Hi, I'm Shobhit Gupta
+# 👋 Hi, I'm Shobhit Gupta
 
-🚀 **Full Stack Developer | Competitive Programmer | MERN & 3D Web Enthusiast**
-💡 Passionate about building scalable web applications, immersive UI/UX, and solving complex algorithmic problems.
-🎓 B.Tech @ **IIT (BHU) Varanasi**
+🎓 **B.Tech Chemical Engineering @ IIT (BHU) Varanasi (2026)**  
+💻 **Full Stack Developer | Competitive Programmer | MERN + 3D Web**  
+🏆 LeetCode **Knight (1980)** | Codeforces **Specialist (1422)**
+
 ---
 
-## 🧑‍💻 About Me
+## 🚀 About Me
 
-* 💻 Full Stack Developer experienced with **React, Node.js, MongoDB**
-* 🎮 Strong background in **Data Structures & Algorithms**
-* 🧠 Competitive Programmer
+- Results-driven **Full Stack Developer** with a strong foundation in **DSA & CS fundamentals**
+- Experienced in building **scalable MERN applications**
+- Passionate about **UI/UX, animations, and 3D web experiences**
+- Proven track record in **global competitive programming contests**
 
-  * **LeetCode Knight** (Max Rating: 1995)
-  * **Codeforces Specialist** (Max Rating: 1422)
-* 🌐 Love creating **animated & 3D web experiences** using GSAP & Three.js
-* 🏆 Ranked globally in multiple LeetCode contests among 30k+ participants
+---
+
+## 🧠 Competitive Programming
+
+- 🟨 **LeetCode Knight** — Max Rating **1980**
+- 🟦 **Codeforces Specialist** — Max Rating **1422**
+- 🌍 Global ranks **655, 743, 967** among **30,000+** participants
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-
+**Languages**  
 `C` `C++` `JavaScript` `Java` `HTML` `MySQL`
 
-### 🎨 Frontend
+**Frontend**  
+`React.js` `Tailwind CSS` `GSAP` `Three.js` `Figma`
 
-`React.js` `Tailwind CSS` `GSAP` `Three.js` `Figma` `HTML` `CSS`
-
-### ⚙️ Backend
-
+**Backend**  
 `Node.js` `Express.js` `MongoDB`
 
-### 📚 CS Fundamentals
-
-`Data Structures & Algorithms` `OOP` `Operating Systems` `DBMS`
-
----
-
-## 🚀 Featured Projects
-
-### 🧠 **Cognito – Full Stack LMS Platform**
-
-🔹 *MERN + AI + Payments*
-
-* Built **50+ reusable responsive components** using React & Shadcn UI
-* Designed secure backend with **Node.js, Express.js & MongoDB**
-* Implemented **JWT + bcrypt authentication**
-* Optimized API performance using **RTK Query** (~30% faster load times)
-* Integrated:
-
-  * 🤖 **Ollama AI** for real-time learning assistance
-  * 💳 **Stripe** for secure payment processing
+**Core CS**  
+`DSA` `OOP` `OS` `DBMS`
 
 ---
 
-### 📱 **Apple iPhone Website Replica**
+## 📌 Featured Projects
 
-🔹 *UI/UX + Animations + 3D*
+### 🧠 Cognito — Full Stack LMS Platform
+**React · Node · MongoDB · RTK Query · AI · Stripe**
 
-* Recreated Apple iPhone 15 Pro product page using **React & Tailwind**
-* Added smooth scroll-based animations with **GSAP**
-* Integrated **interactive 3D models** using **Three.js**
-* Improved performance via lazy loading, image compression & code-splitting
+- Built **50+ reusable responsive components**
+- Secure authentication using **JWT + bcrypt**
+- Optimized APIs with **RTK Query** (~30% faster)
+- Integrated **Ollama AI** for real-time learning assistance
+- Implemented **Stripe** for secure payment processing
 
 ---
 
-### 🔢 **Sorting Visualizer (C++ + SFML)**
+### 📱 Apple iPhone Website Replica
+**React · Tailwind · GSAP · Three.js**
 
-🔹 *Algorithm Visualization*
+- Replica of Apple iPhone 15 Pro product page
+- Scroll-triggered animations using **GSAP**
+- Interactive **3D product models**
+- Performance optimization via lazy loading & code splitting
 
-* Real-time visualization of sorting algorithms using **SFML**
-* Interactive controls for:
+---
 
-  * Array size
-  * Algorithm selection
-  * Random data generation
-* Implemented:
+### 🔢 Sorting Visualizer
+**C++ · SFML**
 
-  * Bubble Sort
-  * Insertion Sort
-  * Merge Sort
-  * Heap Sort
+- Real-time visualization of sorting algorithms
+- Interactive controls for array size & algorithm selection
+- Implemented Bubble, Insertion, Merge & Heap Sort
 
 ---
 
 ## 💼 Experience
 
 ### 🌐 Frontend Web Developer Intern — **OnePV**
+**Nov 2024 – Dec 2024**
 
-📆 *Nov 2024 – Dec 2024*
-
-* Designed complete UI/UX in **Figma**
-* Built a responsive component library using **React & Tailwind**
-* Developed the company’s main marketing website end-to-end
-* Achieved **Lighthouse Accessibility Score: 85**
+- Designed complete UI/UX in **Figma**
+- Built responsive **React + Tailwind** component library
+- Developed company’s main marketing website
+- Achieved **Lighthouse Accessibility Score: 85**
 
 ---
 
 ## 🏆 Achievements
 
-* 🥇 **LeetCode Knight** (Max Rating: 1980)
-* 🥈 **Codeforces Specialist** (Max Rating: 1422)
-* 🌍 Global ranks:
-
-  * 655 – LeetCode Biweekly Contest 164
-  * 743 – Weekly Contest 464
-  * 967 – Weekly Contest 458
+- 🥇 LeetCode Knight (1980)
+- 🥈 Codeforces Specialist (1422)
+- 🌍 Top global ranks in multiple LeetCode contests
 
 ---
 
-## 🤝 Positions of Responsibility
+## 🤝 Leadership & Activities
 
-### 🎬 Event Coordinator — FMC Weekend ’23
+**Event Coordinator — FMC Weekend ’23**  
+- Led *VFXorama* animation event  
+- Managed logistics, publicity & execution  
+- Coordinated **50+ member team**
 
-* Organized **VFXorama** animation event
-* Managed publicity, logistics & scheduling
-* Led a **50+ member team**
+**Aagman Mentor — Indian Music Club**  
+- Mentored IIT BHU freshers  
+- Guided cultural performances & planning  
 
-### 🎵 Aagman Mentor — Indian Music Club
+---
 
-* Mentored freshers during IIT BHU’s Aagman
-* Guided performance planning & participation
+## 📊 GitHub Stats
+
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=SHOBHIT112005&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" 
+    height="165"
+  />
+  <img 
+    src="https://github-readme-streak-stats.herokuapp.com/?user=SHOBHIT112005&theme=tokyonight&hide_border=true" 
+    height="165"
+  />
+</p>
+
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHOBHIT112005&layout=compact&theme=tokyonight&hide_border=true" 
+    height="165"
+  />
+</p>
 
 ---
 
 ## 📫 Connect With Me
 
-* 📧 Email: **[shobhitgupta200511@gmail.com](mailto:shobhitgupta200511@gmail.com)**
-* 💼 LinkedIn: *[Shobhit Gupta](www.linkedin.com/in/shobhit-gupta-4a0b9b258)*
-* 💻 GitHub: [github.com/SHOBHIT112005](https://github.com/SHOBHIT112005)
+- 📧 **Email:** shobhitgupta200511@gmail.com  
+- 💻 **GitHub:** https://github.com/SHOBHIT112005  
+- 💼 **LinkedIn:** (add your link)
 
 ---
 
-### ⭐ If you like my work, consider starring my repositories!
+⭐ **If you like my work, consider starring my repositories!**
