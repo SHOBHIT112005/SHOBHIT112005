@@ -24,6 +24,18 @@
 
 <br>
 
+<h3 align="left">📌 What I'm Looking For</h3>
+<ul>
+  <li>Software Development (SDE) roles</li>
+  <li>Full Stack Web Development roles</li>
+  <li>Internship & full-time opportunities</li>
+  <li>Impact-driven engineering work</li>
+</ul>
+
+<p align="left">⭐️ Feel free to explore my repositories and reach out if you'd like to collaborate.</p>
+
+<br>
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/shobhitgupta200511" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shobhitgupta200511" height="30" width="40" /></a>
@@ -55,8 +67,3 @@
 | **Sorting Visualizer**| Real-time visualizer for **Bubble, Insertion, Merge, and Heap Sort** with interactive controls. | C++, SFML |
 
 <br>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SHOBHIT112005&show_icons=true&theme=tokyonight&hide_border=true" alt="SHOBHIT112005" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHOBHIT112005&layout=compact&theme=tokyonight&hide_border=true" alt="SHOBHIT112005" />
-</p>
