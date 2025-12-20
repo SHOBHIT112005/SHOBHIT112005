@@ -1,9 +1,8 @@
 ## 👋 Hi, I'm Shobhit Gupta
 
 🚀 **Full Stack Developer | Competitive Programmer | MERN & 3D Web Enthusiast**
-🎓 B.Tech in Chemical Engineering @ **IIT (BHU) Varanasi** (CGPA: 8.56)
 💡 Passionate about building scalable web applications, immersive UI/UX, and solving complex algorithmic problems.
-
+🎓 B.Tech @ **IIT (BHU) Varanasi**
 ---
 
 ## 🧑‍💻 About Me
@@ -12,7 +11,7 @@
 * 🎮 Strong background in **Data Structures & Algorithms**
 * 🧠 Competitive Programmer
 
-  * **LeetCode Knight** (Max Rating: 1980)
+  * **LeetCode Knight** (Max Rating: 1995)
   * **Codeforces Specialist** (Max Rating: 1422)
 * 🌐 Love creating **animated & 3D web experiences** using GSAP & Three.js
 * 🏆 Ranked globally in multiple LeetCode contests among 30k+ participants
