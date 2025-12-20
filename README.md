@@ -128,7 +128,7 @@
 ## 📫 Connect With Me
 
 * 📧 Email: **[shobhitgupta200511@gmail.com](mailto:shobhitgupta200511@gmail.com)**
-* 💼 LinkedIn: *(add your LinkedIn URL here)*
+* 💼 LinkedIn: *(www.linkedin.com/in/shobhit-gupta-4a0b9b258)*
 * 💻 GitHub: [github.com/SHOBHIT112005](https://github.com/SHOBHIT112005)
 
 ---
