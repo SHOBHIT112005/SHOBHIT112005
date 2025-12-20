@@ -18,12 +18,12 @@
 
 ### 👨‍💻 About Me
 
-[cite_start]I am a **Results-driven Full Stack Developer** and **Competitive Programmer** currently pursuing my B.Tech in Chemical Engineering at **IIT (BHU) Varanasi** (Class of 2026)[cite: 4, 8, 17]. 
+I am a **Results-driven Full Stack Developer** and **Competitive Programmer** currently pursuing my B.Tech at **IIT (BHU) Varanasi**.
 
-[cite_start]I specialize in designing scalable web applications using the **MERN stack** and creating immersive 3D front-end experiences[cite: 5]. [cite_start]With a strong foundation in **Data Structures and Algorithms**, I actively participate in global coding contests and enjoy solving complex problems[cite: 4, 6].
+I specialize in designing scalable web applications using the **MERN stack** and creating immersive 3D front-end experiences. With a strong foundation in **Data Structures and Algorithms**, I actively participate in global coding contests and enjoy solving complex problems.
 
-* [cite_start]**Experience:** Former Frontend Web Developer Intern at **OnePV**, where I led the end-to-end design and development of the company's primary marketing website[cite: 15, 16].
-* [cite_start]**Achievement:** **Knight** at LeetCode (Max Rating: 1980) & **Specialist** at Codeforces (Max Rating: 1422)[cite: 38].
+* **Experience:** Former Frontend Web Developer Intern at **OnePV**, where I led the end-to-end design and development of the company's primary marketing website.
+* **Achievement:** **Knight** at LeetCode (Max Rating: 1980) & **Specialist** at Codeforces (Max Rating: 1422).
 
 ---
 
@@ -35,7 +35,7 @@
 | **Frontend** | ![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-black?style=flat&logo=three.js&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-Green-green?style=flat) |
 | **Backend** | ![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white) |
 | **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) |
-| **CS Fundamentals**| [cite_start]DSA, OOP, Operating Systems, DBMS [cite: 13] |
+| **CS Fundamentals**| DSA, OOP, Operating Systems, DBMS |
 
 ---
 
@@ -44,28 +44,28 @@
 Here are some of the key projects I have engineered:
 
 #### 🎓 **Cognito Full-Stack LMS Platform**
-[cite_start]A comprehensive Learning Management System built for scalability and security[cite: 24].
+A comprehensive Learning Management System built for scalability and security.
 * **Tech Stack:** React, Node.js, Express.js, MongoDB, Shadcn UI, RTK Query.
 * **Key Features:**
-    * [cite_start]Architected a full-stack solution with **50+ reusable components**[cite: 25].
-    * [cite_start]Integrated **Ollama AI** for real-time learning assistance and **Stripe** for secure payments[cite: 29].
-    * [cite_start]Optimized API calls using **RTK Query**, reducing load times by ~30%[cite: 28].
-    * [cite_start]Secured backend with **JWT** authentication[cite: 27].
+    * Architected a full-stack solution with **50+ reusable components**.
+    * Integrated **Ollama AI** for real-time learning assistance and **Stripe** for secure payments.
+    * Optimized API calls using **RTK Query**, reducing load times by ~30%.
+    * Secured backend with **JWT** authentication.
 
 #### 📱 **Apple iPhone Website Replica**
-[cite_start]A highly interactive, pixel-perfect replica of the iPhone 15 Pro product page[cite: 30, 31].
+A highly interactive, pixel-perfect replica of the iPhone 15 Pro product page.
 * **Tech Stack:** React.js, Tailwind CSS, GSAP, Three.js.
 * **Key Features:**
-    * [cite_start]Incorporated **interactive 3D models** via Three.js for an immersive showcase[cite: 33].
-    * [cite_start]Implemented smooth, **scroll-triggered animations** using GSAP[cite: 32].
-    * [cite_start]Optimized performance via lazy loading and code-splitting[cite: 34].
+    * Incorporated **interactive 3D models** via Three.js for an immersive showcase.
+    * Implemented smooth, **scroll-triggered animations** using GSAP.
+    * Optimized performance via lazy loading and code-splitting.
 
 #### 📊 **Sorting Visualizer**
-[cite_start]A real-time algorithm visualization tool built with C++[cite: 34].
+A real-time algorithm visualization tool built with C++.
 * **Tech Stack:** C++, SFML Library.
 * **Key Features:**
-    * [cite_start]Visualizes **Bubble, Insertion, Merge, and Heap Sort** algorithms[cite: 37].
-    * [cite_start]Features interactive controls for array generation and size adjustment[cite: 36].
+    * Visualizes **Bubble, Insertion, Merge, and Heap Sort** algorithms.
+    * Features interactive controls for array generation and size adjustment.
 
 ---
 
@@ -73,9 +73,8 @@ Here are some of the key projects I have engineered:
 
 I am an active competitive programmer with strong problem-solving skills.
 
-* [cite_start]**LeetCode:** Knight (Max Rating: **1980**)[cite: 38].
-* [cite_start]**Codeforces:** Specialist (Max Rating: **1422**)[cite: 38].
-* [cite_start]**Global Rankings:** Secured ranks **655, 743, and 967** among 30,000+ participants in LeetCode Biweekly Contest 164 and Weekly Contests 464/458[cite: 39].
+* **LeetCode:** Knight (Max Rating: **1995**).
+* **Codeforces:** Specialist (Max Rating: **1422**).
 
 <p align="left">
 <a href="https://leetcode.com/u/SHOBHIT112005/">
