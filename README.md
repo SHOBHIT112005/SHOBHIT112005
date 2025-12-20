@@ -40,8 +40,7 @@
 ---
 
 ### 🏆 Highlights
-- 🟣 **LeetCode Knight** (Rating 1980)
-- 🌍 Global ranks **655, 743, & 967** in LeetCode Contests
+- 🟣 **LeetCode Knight** (Rating 1995)
 - 🏅 **Codeforces Specialist** (Rating 1422)
 - 🎯 Strong foundation in **DSA, OOP, OS, DBMS**
 
