@@ -9,15 +9,17 @@
 🏆 Competitive programming enthusiast (**Knight** @ LeetCode | **Specialist** @ Codeforces)  
 🚀 Experience building **scalable MERN applications** and **interactive frontends** 
 
-📫 Reach me at: **shobhitgupta200511@gmail.com** ---
+📫 Reach me at: **shobhitgupta200511@gmail.com**
+
+---
 
 ## 🌐 Connect with me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/shobhitgupta200511" target="_blank">
+  <a href="www.linkedin.com/in/shobhit-gupta-4a0b9b258" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/u/SHOBHIT112005/" target="_blank">
+  <a href="https://leetcode.com/u/Shin-Tensa-Zangetsu/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
 </p>
