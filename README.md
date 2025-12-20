@@ -24,22 +24,20 @@
 
 <br>
 
-<h3 align="left">📌 What I'm Looking For</h3>
-<ul>
-  <li>Software Development (SDE) roles</li>
-  <li>Full Stack Web Development roles</li>
-  <li>Internship & full-time opportunities</li>
-  <li>Impact-driven engineering work</li>
-</ul>
+### 📌 What I'm Looking For
+* Software Development (SDE) roles
+* Internship & full-time opportunities
+* Impact-driven engineering work
 
-<p align="left">⭐️ Feel free to explore my repositories and reach out if you'd like to collaborate.</p>
+<br>
+
+⭐️ Feel free to explore my repositories and reach out if you'd like to collaborate.
 
 <br>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/shobhitgupta200511" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shobhitgupta200511" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/SHOBHIT112005/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leetcode.svg" alt="shobhitgupta200511" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/shobhitgupta200511" target="blank"><img align="center" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="shobhitgupta200511" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
