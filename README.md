@@ -134,14 +134,3 @@
 ---
 
 ### ⭐ If you like my work, consider starring my repositories!
-
----
-
-If you want, I can:
-
-* Add **GitHub stats & streaks**
-* Make a **minimal / flashy version**
-* Customize it for **SDE / Internship / Open Source**
-* Auto-generate **project cards with links**
-
-Just tell me 👍
