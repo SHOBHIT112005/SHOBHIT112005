@@ -1,136 +1,99 @@
-## 👋 Hi, I'm Shobhit Gupta
+<h1 align="center">Hi there, I'm Shobhit Gupta 👋</h1>
 
-🚀 **Full Stack Developer | Competitive Programmer | MERN & 3D Web Enthusiast**
-💡 Passionate about building scalable web applications, immersive UI/UX, and solving complex algorithmic problems.
+<h3 align="center">Full Stack Developer | Competitive Programmer | B.Tech @ IIT (BHU) Varanasi</h3>
 
----
-
-## 🧑‍💻 About Me
-
-* 💻 Full Stack Developer experienced with **React, Node.js, MongoDB**
-* 🎮 Strong background in **Data Structures & Algorithms**
-* 🧠 Competitive Programmer
-
-  * **LeetCode Knight** (Max Rating: 1995)
-  * **Codeforces Specialist** (Max Rating: 1422)
-* 🌐 Love creating **animated & 3D web experiences** using GSAP & Three.js
-* 🏆 Ranked globally in multiple LeetCode contests among 30k+ participants
+<p align="center">
+  <a href="https://www.linkedin.com/in/shobhitgupta200511">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shobhitgupta200511@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail" alt="Email" />
+  </a>
+  <a href="https://leetcode.com/u/SHOBHIT112005/">
+    <img src="https://img.shields.io/badge/LeetCode-Knight-orange?style=for-the-badge&logo=leetcode" alt="LeetCode" />
+  </a>
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+### 👨‍💻 About Me
 
-### 💻 Languages
+[cite_start]I am a **Results-driven Full Stack Developer** and **Competitive Programmer** currently pursuing my B.Tech in Chemical Engineering at **IIT (BHU) Varanasi** (Class of 2026)[cite: 4, 8, 17]. 
 
-`C` `C++` `JavaScript` `Java` `HTML` `MySQL`
+[cite_start]I specialize in designing scalable web applications using the **MERN stack** and creating immersive 3D front-end experiences[cite: 5]. [cite_start]With a strong foundation in **Data Structures and Algorithms**, I actively participate in global coding contests and enjoy solving complex problems[cite: 4, 6].
 
-### 🎨 Frontend
-
-`React.js` `Tailwind CSS` `GSAP` `Three.js` `Figma` `HTML` `CSS`
-
-### ⚙️ Backend
-
-`Node.js` `Express.js` `MongoDB`
-
-### 📚 CS Fundamentals
-
-`Data Structures & Algorithms` `OOP` `Operating Systems` `DBMS`
+* [cite_start]**Experience:** Former Frontend Web Developer Intern at **OnePV**, where I led the end-to-end design and development of the company's primary marketing website[cite: 15, 16].
+* [cite_start]**Achievement:** **Knight** at LeetCode (Max Rating: 1980) & **Specialist** at Codeforces (Max Rating: 1422)[cite: 38].
 
 ---
 
-## 🚀 Featured Projects
+### 🛠️ Tech Stack
 
-### 🧠 **Cognito – Full Stack LMS Platform**
-
-🔹 *MERN + AI + Payments*
-
-* Built **50+ reusable responsive components** using React & Shadcn UI
-* Designed secure backend with **Node.js, Express.js & MongoDB**
-* Implemented **JWT + bcrypt authentication**
-* Optimized API performance using **RTK Query** (~30% faster load times)
-* Integrated:
-
-  * 🤖 **Ollama AI** for real-time learning assistance
-  * 💳 **Stripe** for secure payment processing
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-black?style=flat&logo=three.js&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-Green-green?style=flat) |
+| **Backend** | ![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=flat&logo=mysql&logoColor=white) |
+| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) |
+| **CS Fundamentals**| [cite_start]DSA, OOP, Operating Systems, DBMS [cite: 13] |
 
 ---
 
-### 📱 **Apple iPhone Website Replica**
+### 🚀 Projects
 
-🔹 *UI/UX + Animations + 3D*
+Here are some of the key projects I have engineered:
 
-* Recreated Apple iPhone 15 Pro product page using **React & Tailwind**
-* Added smooth scroll-based animations with **GSAP**
-* Integrated **interactive 3D models** using **Three.js**
-* Improved performance via lazy loading, image compression & code-splitting
+#### 🎓 **Cognito Full-Stack LMS Platform**
+[cite_start]A comprehensive Learning Management System built for scalability and security[cite: 24].
+* **Tech Stack:** React, Node.js, Express.js, MongoDB, Shadcn UI, RTK Query.
+* **Key Features:**
+    * [cite_start]Architected a full-stack solution with **50+ reusable components**[cite: 25].
+    * [cite_start]Integrated **Ollama AI** for real-time learning assistance and **Stripe** for secure payments[cite: 29].
+    * [cite_start]Optimized API calls using **RTK Query**, reducing load times by ~30%[cite: 28].
+    * [cite_start]Secured backend with **JWT** authentication[cite: 27].
 
----
+#### 📱 **Apple iPhone Website Replica**
+[cite_start]A highly interactive, pixel-perfect replica of the iPhone 15 Pro product page[cite: 30, 31].
+* **Tech Stack:** React.js, Tailwind CSS, GSAP, Three.js.
+* **Key Features:**
+    * [cite_start]Incorporated **interactive 3D models** via Three.js for an immersive showcase[cite: 33].
+    * [cite_start]Implemented smooth, **scroll-triggered animations** using GSAP[cite: 32].
+    * [cite_start]Optimized performance via lazy loading and code-splitting[cite: 34].
 
-### 🔢 **Sorting Visualizer (C++ + SFML)**
-
-🔹 *Algorithm Visualization*
-
-* Real-time visualization of sorting algorithms using **SFML**
-* Interactive controls for:
-
-  * Array size
-  * Algorithm selection
-  * Random data generation
-* Implemented:
-
-  * Bubble Sort
-  * Insertion Sort
-  * Merge Sort
-  * Heap Sort
-
----
-
-## 💼 Experience
-
-### 🌐 Frontend Web Developer Intern — **OnePV**
-
-📆 *Nov 2024 – Dec 2024*
-
-* Designed complete UI/UX in **Figma**
-* Built a responsive component library using **React & Tailwind**
-* Developed the company’s main marketing website end-to-end
-* Achieved **Lighthouse Accessibility Score: 85**
+#### 📊 **Sorting Visualizer**
+[cite_start]A real-time algorithm visualization tool built with C++[cite: 34].
+* **Tech Stack:** C++, SFML Library.
+* **Key Features:**
+    * [cite_start]Visualizes **Bubble, Insertion, Merge, and Heap Sort** algorithms[cite: 37].
+    * [cite_start]Features interactive controls for array generation and size adjustment[cite: 36].
 
 ---
 
-## 🏆 Achievements
+### 🏆 Competitive Programming & Achievements
 
-* 🥇 **LeetCode Knight** (Max Rating: 1980)
-* 🥈 **Codeforces Specialist** (Max Rating: 1422)
-* 🌍 Global ranks:
+I am an active competitive programmer with strong problem-solving skills.
 
-  * 655 – LeetCode Biweekly Contest 164
-  * 743 – Weekly Contest 464
-  * 967 – Weekly Contest 458
+* [cite_start]**LeetCode:** Knight (Max Rating: **1980**)[cite: 38].
+* [cite_start]**Codeforces:** Specialist (Max Rating: **1422**)[cite: 38].
+* [cite_start]**Global Rankings:** Secured ranks **655, 743, and 967** among 30,000+ participants in LeetCode Biweekly Contest 164 and Weekly Contests 464/458[cite: 39].
 
----
-
-## 🤝 Positions of Responsibility
-
-### 🎬 Event Coordinator — FMC Weekend ’23
-
-* Organized **VFXorama** animation event
-* Managed publicity, logistics & scheduling
-* Led a **50+ member team**
-
-### 🎵 Aagman Mentor — Indian Music Club
-
-* Mentored freshers during IIT BHU’s Aagman
-* Guided performance planning & participation
+<p align="left">
+<a href="https://leetcode.com/u/SHOBHIT112005/">
+  <img src="https://leetcard.jacoblin.cool/SHOBHIT112005?theme=dark&font=Syne%20Mono&ext=heatmap" alt="LeetCode Stats" />
+</a>
+</p>
 
 ---
 
-## 📫 Connect With Me
+### 📈 GitHub Stats
 
-* 📧 Email: **[shobhitgupta200511@gmail.com](mailto:shobhitgupta200511@gmail.com)**
-* 💼 LinkedIn: *(add your LinkedIn URL here)*
-* 💻 GitHub: [github.com/SHOBHIT112005](https://github.com/SHOBHIT112005)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SHOBHIT112005&show_icons=true&theme=tokyonight" alt="Shobhit's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHOBHIT112005&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 
 ---
 
-### ⭐ If you like my work, consider starring my repositories!
+<p align="center">
+  Made with ❤️ by Shobhit
+</p>
