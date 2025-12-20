@@ -6,7 +6,7 @@
 
 - 🎓 Pre-final year B.Tech student at **IIT (BHU), Varanasi** 
 - 💻 Strong focus on **Full Stack Development, Algorithms, and 3D Web Experiences** 
-- 🏆 Competitive programming enthusiast (**Knight** @ LeetCode | **Specialist** @ Codeforces)  
+- 🏆 Competitive programming enthusiast (**Knight** @ LeetCode | **Specialist** @ Codeforces | **1000+** problems across LeetCode & Codeforces)  
 - 🚀 Experience building **scalable MERN applications** and **interactive frontends** 
 
 📫 Reach me at: **shobhitgupta200511@gmail.com**
