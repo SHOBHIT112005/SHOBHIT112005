@@ -4,11 +4,11 @@
 
 ---
 
-- 🎓 Pre-final year B.Tech student at **IIT (BHU), Varanasi** 
 - 💻 Strong focus on **Full Stack Development, Algorithms, and 3D Web Experiences** 
 - 🏆 Competitive programming enthusiast (**1000+** problems across LeetCode & Codeforces)  
 - 🚀 Experience building **scalable MERN applications** and **interactive frontends** 
-
+- 🎓 B.Tech from **IIT (BHU), Varanasi**
+- 
 📫 Reach me at: **shobhitgupta200511@gmail.com**
 
 ---
@@ -29,7 +29,7 @@
 ## 🛠 Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,js,html,css,react,nodejs,express,mongodb,mysql,git,figma,tailwind" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,java,js,html,css,react,nodejs,express,mongodb,mysql,git,figma,tailwind,redis,postgresql" />
 </p>
 
 <p align="left">
