@@ -8,7 +8,7 @@
 - 🏆 Competitive programming enthusiast (**1000+** problems across LeetCode & Codeforces)  
 - 🚀 Experience building **scalable MERN applications** and **interactive frontends** 
 - 🎓 B.Tech from **IIT (BHU), Varanasi**
-- 
+
 📫 Reach me at: **shobhitgupta200511@gmail.com**
 
 ---
