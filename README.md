@@ -10,7 +10,7 @@
 - 🎓 B.Tech from **IIT (BHU), Varanasi**
 
 📫 Reach me at: **shobhitgupta200511@gmail.com**
-🚀 My Portfolio : (Portfolio)[https://my-portfolio-silk-ten-91.vercel.app/]
+🚀 My Portfolio: [Portfolio](https://my-portfolio-silk-ten-91.vercel.app/)
 
 ---
 
